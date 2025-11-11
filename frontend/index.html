@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Drawsus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Who is it???</h1>
+  <div id="startMenu">
+  <button id="createLobbyBtn">Create New Lobby</button>
+
+  <div style="margin-top: 20px;">
+    <input id="joinRoomCode" placeholder="Enter Lobby Code to Join" />
+    <button id="joinLobbyBtn">Join Lobby</button>
+  </div>
+</div>
+
+<div id="lobby" style="display:none;">
+  <h3>Lobby Code: <span id="lobbyCode"></span></h3>
+  <h4>Players:</h4>
+  <ul id="playersList"></ul>
+  <button id="startGameBtn">Start Game</button>
+</div>
+
+<!-- Your existing theme, canvas, submit buttons etc remain below -->
+<h2 id="theme"></h2>
+<canvas id="drawArea" width="400" height="400"></canvas>
+<button id="submit">Submit Drawing</button>
+
+<div id="gallery"></div>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

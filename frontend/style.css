@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+canvas {
+  border: 2px solid #000;
+  background: #fff;
+  cursor: crosshair;
+  margin-top: 10px;
+}
+
+#gallery img {
+  margin: 5px;
+  border: 2px solid transparent;
+  transition: 0.2s;
+}
+
+#gallery img:hover {
+  border: 2px solid red;
+  cursor: pointer;
+}
